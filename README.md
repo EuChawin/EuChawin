@@ -1,91 +1,56 @@
 # Hi, I'm Chawin 👋
 
-Computer Engineering student at KMITL from Thailand with interests in technology, entrepreneurship, and continuous learning.
+Computer Engineering student at **KMITL** (King Mongkut's Institute of Technology Ladkrabang), Thailand — exploring the intersection of **AI, software systems, and entrepreneurship**.
 
-I enjoy building projects that combine software, AI, and real-world problem solving while exploring how technology can create meaningful impact. Alongside technical work, I value leadership, communication, and learning from people with different perspectives.
+[![Portfolio](https://img.shields.io/badge/Portfolio-euchawin.vercel.app-3B5BDB?style=flat-square&logo=vercel&logoColor=white)](https://euchawin.vercel.app)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Chawin%20Phaikeaw-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/chawin-phaikeaw-510482319/)
+[![Email](https://img.shields.io/badge/Email-europhaikeaw%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:europhaikeaw@gmail.com)
 
-## Currently
-
-* 🎓 Computer Engineering student
-* 🤖 Interested in AI, robotics, and software development
-* 🌏 Exploring technology, entrepreneurship, and innovation
-* 📈 Learning about investing and financial markets
-* 🚀 Building projects and continuously expanding my skills
+---
 
 ## Featured Projects
 
-### Weathera
+| Project | Summary | Stack | Links |
+|---|---|---|---|
+| **ClearLoop** | Evidence-first radiology follow-up coordination platform *(HSIL Hackathon 2027)* | Next.js 15 · FastAPI · PostgreSQL · Docker | [Repo](https://github.com/EuChawin/clearloop-demo) · [Demo](https://clearloop-demo.vercel.app) · [Case Study](https://euchawin.vercel.app/projects/clearloop) |
+| **Chawin's Portfolio** | CMS-powered personal portfolio with hardened Supabase RLS & Next.js 15 | Next.js 15 · TypeScript · Supabase · Tailwind | [Repo](https://github.com/EuChawin/Chawin-s-Web-Portfolio) · [Live](https://euchawin.vercel.app) |
+| **Weathera** | **1st Place** — AiCE Warp Camp 2025 HVAC energy optimization platform | Python · XGBoost · Random Forest · Streamlit | [Repo](https://github.com/EuChawin/Weathera) · [Demo](https://weatheraenergyoptimizator.streamlit.app) · [Case Study](https://euchawin.vercel.app/projects/weathera) |
+| **ZEBRA** | **2nd Place** — ODOS Aalto University wellness & decision companion app | HTML · CSS · JavaScript · Flutter · Vercel | [Repo](https://github.com/EuChawin/ZebraMentalHealthApp) · [Demo](https://zebra-mental-health-app.vercel.app) · [Case Study](https://euchawin.vercel.app/projects/zebra) |
+| **RoadSense AI** | KMITL SAIG Lab pre-trip road accident severity prediction | Python · LightGBM · Random Forest · FastAPI | [Repo](https://github.com/EuChawin/RoadSenseAI) · [Case Study](https://euchawin.vercel.app/projects/roadsense-ai) |
+| **iAttend** | Hardware-software RFID student attendance system | Arduino · Python · PHP · SQLite | [Repo](https://github.com/EuChawin/iAttend) · [Case Study](https://euchawin.vercel.app/projects/iattend) |
+| **Glyco** | Mobile-first React 19 health & glucose dashboard prototype | React 19 · Vite · Tailwind CSS | [Repo](https://github.com/EuChawin/Glyco) · [Case Study](https://euchawin.vercel.app/projects/glyco) |
 
-AI-powered energy optimization system developed during AiCE Warp Camp 2025.
+---
 
-* Team Leader
-* Trained machine learning models using XGBoost and Random Forest
-* Built a web application prototype
-* 🏆 First Place Winner
+## Tech Stack
 
-### iAttend
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![Arduino](https://img.shields.io/badge/Arduino-00878F?style=flat-square&logo=arduino&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
-Smart attendance system using RFID and Arduino.
+---
 
-* Arduino + RFID integration
-* Attendance tracking website
-* Presented during Science Day
-* Developed as an Independent Study project
+## Highlights & Experience
 
-### ZEBRA
+- 🇫🇮 **ODOS International Program** — Aalto University, Finland
+- 🏆 **1st Place** — AiCE Warp Camp 2025, CMKL University (*Weathera*)
+- 🥈 **2nd Place** — ODOS Summer Program, Aalto University (*ZEBRA*)
+- 👥 **Vice President** — English Program Student Council
+- 🎤 **Master of Ceremonies** — ACN Showcase 2025 & Graduation Representative Speaker
 
-A wellness application concept developed during the ODOS Summer Program at Aalto University.
+## Currently Exploring
 
-* Decision guidance tools
-* Reflection and journaling features
-* Mindfulness support
-* Community-driven design
-
-## Experiences
-
-* 🇫🇮 ODOS Summer Program at Aalto University, Finland
-* 🏆 First Place, AiCE Warp Camp 2025
-* 👥 Vice President, English Program Student Council
-* 🎤 Master of Ceremonies, ACN Showcase 2025
-* 🎓 Graduation Representative Speaker
-
-## Skills
-
-**Programming**
-
-* Python
-* HTML
-* CSS
-* JavaScript
-
-**Technology**
-
-* Machine Learning
-* Computer Vision
-* Arduino
-* AI Prototyping
-
-**Professional**
-
-* Leadership
-* Public Speaking
-* Teamwork
-* Event Organization
-* Problem Solving
-
-## Certifications
-
-* IBM AI Foundations for Everyone
-* Building Fundamental AI Models
-* RAAI Online Camp
-* AiCE Warp Camp
-* ODOS Program
-
-## Connect
-
-* Portfolio: https://euchawin.vercel.app
-* LinkedIn: https://www.linkedin.com/in/chawin-phaikeaw-510482319/
-* Email: europhaikeaw@gmail.com
+- AI/ML systems for healthcare & real-world decision support
+- Full-stack product engineering (Next.js, FastAPI, Supabase, PostgreSQL)
+- Technology entrepreneurship, investing, and lifelong learning
 
 ---
 
