@@ -12,6 +12,8 @@ Computer Engineering student at **KMITL** (King Mongkut's Institute of Technolog
 
 | Project | Summary | Stack | Links |
 |---|---|---|---|
+| **Telecom Predictive Retention** | GCI World 2026 final project — churn prediction (`0.6969` Test AUC) & retention proposal | Python · XGBoost · LightGBM · Scikit-learn | [Repo](https://github.com/EuChawin/telecom-churn-retention-analytics) · [Case Study](https://euchawin.vercel.app/projects/telecom-predictive-retention) |
+| **Home Credit Default Risk** | GCI World 2026 competition — 7-experiment GBDT & stacking pipeline (`0.76199` OOF AUC) | Python · LightGBM · CatBoost · XGBoost | [Repo](https://github.com/EuChawin/home-credit-default-risk-gci) · [Case Study](https://euchawin.vercel.app/projects/home-credit-default-risk) |
 | **ClearLoop** | Evidence-first radiology follow-up coordination platform *(HSIL Hackathon 2027)* | Next.js 15 · FastAPI · PostgreSQL · Docker | [Repo](https://github.com/EuChawin/clearloop-demo) · [Demo](https://clearloop-demo.vercel.app) · [Case Study](https://euchawin.vercel.app/projects/clearloop) |
 | **Chawin's Portfolio** | CMS-powered personal portfolio with hardened Supabase RLS & Next.js 15 | Next.js 15 · TypeScript · Supabase · Tailwind | [Repo](https://github.com/EuChawin/Chawin-s-Web-Portfolio) · [Live](https://euchawin.vercel.app) |
 | **Weathera** | **1st Place** — AiCE Warp Camp 2025 HVAC energy optimization platform | Python · XGBoost · Random Forest · Streamlit | [Repo](https://github.com/EuChawin/Weathera) · [Demo](https://weatheraenergyoptimizator.streamlit.app) · [Case Study](https://euchawin.vercel.app/projects/weathera) |
@@ -25,6 +27,10 @@ Computer Engineering student at **KMITL** (King Mongkut's Institute of Technolog
 ## Tech Stack
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![XGBoost](https://img.shields.io/badge/XGBoost-EB5B2B?style=flat-square)
+![LightGBM](https://img.shields.io/badge/LightGBM-02569B?style=flat-square)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
@@ -40,6 +46,7 @@ Computer Engineering student at **KMITL** (King Mongkut's Institute of Technolog
 
 ## Highlights & Experience
 
+- 🌏 **GCI World 2026** — International AI & Data Science Program, Matsuo-Iwasawa Lab (University of Tokyo)
 - 🇫🇮 **ODOS International Program** — Aalto University, Finland
 - 🏆 **1st Place** — AiCE Warp Camp 2025, CMKL University (*Weathera*)
 - 🥈 **2nd Place** — ODOS Summer Program, Aalto University (*ZEBRA*)
